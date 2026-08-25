@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMart - Professional E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">Tech<span>Mart</span></div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search gadgets, laptops, phones...">
+                <button type="button">Search</button>
+            </div>
+            <div class="nav-icons">
+                <a href="#wishlist" class="icon-link">❤️ <span>Wishlist</span></a>
+                <a href="#cart" class="icon-link">🛒 <span id="cart-count">Cart (0)</span></a>
+                <a href="#account" class="icon-link">👤 <span>Account</span></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Category Menu Bar -->
+    <nav class="category-nav">
+        <ul>
+            <li><a href="#all" class="active">All Categories</a></li>
+            <li><a href="#laptops">Laptops & Computers</a></li>
+            <li><a href="#smartphones">Smartphones</a></li>
+            <li><a href="#audio">Headphones & Audio</a></li>
+            <li><a href="#watches">Smartwatches</a></li>
+            <li><a href="#accessories">Accessories</a></li>
+            <li><a href="#deals" class="deal-link">Today's Deals</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <span class="badge">Limited Time Offer</span>
+            <h1>Next-Gen Tech Gadgets Up to 40% Off</h1>
+            <p>Upgrade your setup with top-tier laptops, flagship smartphones, and premium audio gear.</p>
+            <a href="#products" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Features Banner -->
+    <section class="features-bar">
+        <div class="feature-item">
+            <div class="feature-icon">🚚</div>
+            <div class="feature-text">
+                <h4>Free Shipping</h4>
+                <p>On orders over $50</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <div class="feature-text">
+                <h4>2 Year Warranty</h4>
+                <p>100% authentic products</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🎧</div>
+            <div class="feature-text">
+                <h4>24/7 Support</h4>
+                <p>Dedicated assistance</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💳</div>
+            <div class="feature-text">
+                <h4>Secure Payment</h4>
+                <p>Encrypted transactions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products Section -->
+    <main class="main-container" id="products">
+        <div class="section-header">
+            <h2>Featured Products</h2>
+            <p>Explore our best-selling tech electronics</p>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="card-badge">Hot</div>
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500" alt="MacBook Pro">
+                <div class="card-body">
+                    <span class="category-name">Laptops</span>
+                    <h3>MacBook Pro M3 Max</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ <span>(128)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$1,999.00</span>
+                        <span class="old-price">$2,199.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="card-badge sale">-15%</div>
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="iPhone 15 Pro">
+                <div class="card-body">
+                    <span class="category-name">Smartphones</span>
+                    <h3>iPhone 15 Pro Max</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ <span>(95)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$1,199.00</span>
+                        <span class="old-price">$1,299.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Sony Headphones">
+                <div class="card-body">
+                    <span class="category-name">Audio</span>
+                    <h3>Sony WH-1000XM5</h3>
+                    <div class="rating">⭐⭐⭐⭐☆ <span>(64)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$349.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="card-badge">New</div>
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Smartwatch">
+                <div class="card-body">
+                    <span class="category-name">Watches</span>
+                    <h3>Apple Watch Series 9</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ <span>(42)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$399.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500" alt="Gaming Laptop">
+                <div class="card-body">
+                    <span class="category-name">Laptops</span>
+                    <h3>ASUS ROG Strix G16</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ <span>(81)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$1,499.00</span>
+                        <span class="old-price">$1,699.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="card-badge sale">-20%</div>
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500" alt="Samsung Galaxy">
+                <div class="card-body">
+                    <span class="category-name">Smartphones</span>
+                    <h3>Samsung Galaxy S24 Ultra</h3>
+                    <div class="rating">⭐⭐⭐⭐☆ <span>(110)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$999.00</span>
+                        <span class="old-price">$1,199.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500" alt="AirPods Pro">
+                <div class="card-body">
+                    <span class="category-name">Audio</span>
+                    <h3>AirPods Pro 2nd Gen</h3>
+                    <div class="rating">⭐⭐⭐⭐⭐ <span>(210)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$229.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=500" alt="Smartwatch">
+                <div class="card-body">
+                    <span class="category-name">Watches</span>
+                    <h3>Galaxy Watch 6 Pro</h3>
+                    <div class="rating">⭐⭐⭐⭐☆ <span>(35)</span></div>
+                    <div class="price-box">
+                        <span class="current-price">$299.00</span>
+                    </div>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Tech<span>Mart</span></h3>
+                <p>Your one-stop destination for modern tech accessories, electronics, and smart gadgets.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Shop Products</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Help & FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get special discount offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TechMart. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
